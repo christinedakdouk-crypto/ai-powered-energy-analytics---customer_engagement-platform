@@ -1,0 +1,53 @@
+# Environment variables
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+!.env.sample
+
+# API keys, secrets and credentials
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+secrets/
+credentials/
+secrets.json
+credentials.json
+service-account*.json
+service_account*.json
+api_keys.json
+tokens.json
+
+# Gemini and local AI configuration
+.vscode/gemini-mcp/
+.gemini/
+
+# Python dependencies and cache
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node.js dependencies and build files
+node_modules/
+.next/
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Local temporary files
+*.tmp
+*.temp
+
+# Operating system files
+.DS_Store
+Thumbs.db
