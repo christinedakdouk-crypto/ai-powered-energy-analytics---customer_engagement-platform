@@ -1,0 +1,4 @@
+# Fitted-model artifacts are derived from the database, not source. They are
+# rebuilt automatically the first time a forecast is requested.
+*
+!.gitignore
